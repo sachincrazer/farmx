@@ -1,0 +1,12 @@
+{
+  "name": "farmx",
+  "version": "1.0.0",
+  "description": "FarmX – AI-driven farmer-to-buyer marketplace",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend && npx vite",
+    "dev": "npm run dev:backend & npm run dev:frontend",
+    "start": "node backend/server.js"
+  }
+}
